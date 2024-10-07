@@ -1,5 +1,111 @@
-(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
-  (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "20186263-a8b8-4206-a124-d1ee34b36c8f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 170.18 50.8)
+		(size 12.7 26.67)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4e18fd97-dec0-403e-82ec-65681b2a7b4a")
+		(property "Sheetname" "VHN7100"
+			(at 170.18 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VHN7100.kicad_sch"
+			(at 170.18 78.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "INA" input
+			(at 182.88 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0cc9edd9-b2bc-47cb-a3eb-0714e65ab9bd")
+		)
+		(pin "INB" input
+			(at 182.88 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f3847085-ec21-480a-b6ed-6888bcf3cdaa")
+		)
+		(pin "PWM" input
+			(at 182.88 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0ee3f449-d39f-43d9-a5af-c3ce0241050f")
+		)
+		(pin "SEL0" input
+			(at 182.88 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "84f745ed-7666-4e57-9217-ccfcc3843a24")
+		)
+		(pin "CS" output
+			(at 182.88 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "12f9a382-716e-4896-abe7-fb34f7654d52")
+		)
+		(pin "Vsense" output
+			(at 182.88 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9d9f8b4b-295a-459f-a0fe-485f74a08f9b")
+		)
+		(instances
+			(project "wnh"
+				(path "/20186263-a8b8-4206-a124-d1ee34b36c8f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
 )
