@@ -385,11 +385,15 @@
   "sheets": [
     [
       "8a1b09aa-1a75-4245-a538-6520392722ce",
-      "Root"
+      "Główny"
     ],
     [
       "476090d5-6f0c-49c9-9671-b73545caabe5",
       "VNH7100"
+    ],
+    [
+      "8f372fb9-714a-43f9-91f5-383fdfe3b64a",
+      "STM32G473QETx"
     ]
   ],
   "text_variables": {}

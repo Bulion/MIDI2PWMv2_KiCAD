@@ -103,6 +103,44 @@
 			)
 		)
 	)
+	(sheet
+		(at 68.58 67.31)
+		(size 12.7 57.15)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8f372fb9-714a-43f9-91f5-383fdfe3b64a")
+		(property "Sheetname" "STM32G473QETx"
+			(at 68.58 66.5984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32G473QETx.kicad_sch"
+			(at 68.58 125.0446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MIDI2PWMv2"
+				(path "/8a1b09aa-1a75-4245-a538-6520392722ce"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
