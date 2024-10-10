@@ -1,5 +1,111 @@
-(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
-  (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "8a1b09aa-1a75-4245-a538-6520392722ce")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 164.465 55.245)
+		(size 12.7 16.51)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "476090d5-6f0c-49c9-9671-b73545caabe5")
+		(property "Sheetname" "VNH7100"
+			(at 164.465 54.5334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "VNH7100.kicad_sch"
+			(at 164.465 72.3396 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "INA" input
+			(at 164.465 57.15 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "33623dc5-3599-459a-9315-2d9420f0357a")
+		)
+		(pin "INB" input
+			(at 164.465 59.69 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "381f0967-17d0-4d6b-bfac-bea589d307c6")
+		)
+		(pin "PWM" input
+			(at 164.465 62.23 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "93f7f817-1032-4883-ad45-c50a8e80d083")
+		)
+		(pin "SEL0" input
+			(at 164.465 64.77 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "af50e837-e1a8-441d-8746-59c52a1ab200")
+		)
+		(pin "CS" output
+			(at 164.465 67.31 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "064ff51d-1d08-4c38-b763-05eb947e16bd")
+		)
+		(pin "Vsense" output
+			(at 164.465 69.85 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d24cb6e5-517b-49be-a440-1b63543fbbf8")
+		)
+		(instances
+			(project "MIDI2PWMv2"
+				(path "/8a1b09aa-1a75-4245-a538-6520392722ce"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
 )
