@@ -105,7 +105,7 @@
 	)
 	(sheet
 		(at 68.58 67.31)
-		(size 12.7 57.15)
+		(size 36.83 67.31)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -125,13 +125,213 @@
 			)
 		)
 		(property "Sheetfile" "STM32G473QETx.kicad_sch"
-			(at 68.58 125.0446 0)
+			(at 68.58 135.2046 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
 			)
+		)
+		(pin "USART1_RX" output
+			(at 68.58 74.93 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2a273a24-1b6c-4649-ba1d-bc4b397ed481")
+		)
+		(pin "USART2_TX" output
+			(at 68.58 80.01 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "033ef6cc-860d-461e-b43a-13ec5f888dd5")
+		)
+		(pin "UART1_TX" output
+			(at 68.58 86.36 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "24c0322f-b713-4f20-8a74-5281fd54bf63")
+		)
+		(pin "USART2_RX" output
+			(at 68.58 91.44 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "2fea5f48-f2f4-4f64-9218-10fb4005f972")
+		)
+		(pin "VNH5" bidirectional
+			(at 105.41 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "57a6482d-340e-4e21-ac60-ef773760a860")
+		)
+		(pin "VNH16" bidirectional
+			(at 105.41 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c8133a31-bef9-4972-a9a3-e8a43edd22be")
+		)
+		(pin "VNH8" bidirectional
+			(at 105.41 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "c755137d-c46b-4403-9c7f-e76a579e041d")
+		)
+		(pin "VNH7" bidirectional
+			(at 105.41 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "191334f9-7097-4465-9d9e-abf1c46f2b21")
+		)
+		(pin "VNH6" bidirectional
+			(at 105.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e4671804-9b04-43fc-b91a-6169ad92c1c1")
+		)
+		(pin "VNH13" bidirectional
+			(at 105.41 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "190e4181-bb85-4b3d-a788-c65f08c7d950")
+		)
+		(pin "VNH14" bidirectional
+			(at 105.41 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "91808037-a1fe-451e-b394-f25f47769143")
+		)
+		(pin "VNH15" bidirectional
+			(at 105.41 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3f93a041-defb-49bf-b7d9-448b3b78b4f5")
+		)
+		(pin "VNH11" bidirectional
+			(at 105.41 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f389a4a7-70da-4a4c-ac85-229647ecc373")
+		)
+		(pin "VNH12" bidirectional
+			(at 105.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "eb99d502-28ed-4b1c-96c8-9e1bc3ab1e9d")
+		)
+		(pin "VNH9" bidirectional
+			(at 105.41 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4f057e11-7279-4b73-8d2d-59d0c7113778")
+		)
+		(pin "VNH10" bidirectional
+			(at 105.41 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "04dbdf78-03e2-4294-8360-3efa09b1afec")
+		)
+		(pin "VNH1" bidirectional
+			(at 105.41 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "83b8fc77-b83a-4480-b619-89fe7fcfc05f")
+		)
+		(pin "VNH2" bidirectional
+			(at 105.41 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a16f2bb7-2a23-4880-9732-85283e84aaf9")
+		)
+		(pin "VNH3" bidirectional
+			(at 105.41 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "51d9dcc2-b4b3-4f86-a03d-cd7fda8d1400")
+		)
+		(pin "VNH4" bidirectional
+			(at 105.41 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "28ebc871-6f65-4698-99cc-011e35608b6e")
 		)
 		(instances
 			(project "MIDI2PWMv2"
