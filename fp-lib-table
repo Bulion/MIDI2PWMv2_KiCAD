@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "VNH7100ASTR")(type "KiCad")(uri "${KIPRJMOD}/libs/VNH7100ASTR")(options "")(descr ""))
+  (lib (name "USB4215-03-A_REVA")(type "KiCad")(uri "${KIPRJMOD}/libs/USB4215-03-A_REVA")(options "")(descr ""))
+  (lib (name "wago_2604-1102")(type "KiCad")(uri "${KIPRJMOD}/libs/wago_2604-1102")(options "")(descr ""))
+  (lib (name "KCDX-5S-N")(type "KiCad")(uri "${KIPRJMOD}/libs/KCDX-5S-N")(options "")(descr ""))
+  (lib (name "ETQ-P5M220YSC")(type "KiCad")(uri "${KIPRJMOD}/libs/ETQ-P5M220YSC")(options "")(descr ""))
+)
