@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+    tags: ['v*']
+  pull_request:
+
+jobs:
+  fabrication:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: INTI-CMNB/KiBot@v2_k8
+        with:
+          config: config.kibot.yaml
+          schema: MIDI2PWMv2.kicad_sch
+          board: MIDI2PWMv2.kicad_pcb
+          dir: output
+
+      - name: Upload documentation
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: documentation
+          path: |
+            output/docs/
+
+      - name: Upload JLCPCB production files
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: JLCPCB
+          path: output/JLCPCB/
+
+      - name: Upload PCBWay production files
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PCBWay
+          path: output/PCBWay/
+
+  release:
+    needs: fabrication
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: INTI-CMNB/KiBot@v2_k8
+        with:
+          config: config.kibot.yaml
+          schema: MIDI2PWMv2.kicad_sch
+          board: MIDI2PWMv2.kicad_pcb
+          dir: output
+
+      - name: Create release archives
+        run: |
+          cd output
+          zip -r ../MIDI2PWMv2-docs.zip docs/
+          zip -r ../MIDI2PWMv2-JLCPCB.zip JLCPCB/
+          zip -r ../MIDI2PWMv2-PCBWay.zip PCBWay/
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            MIDI2PWMv2-docs.zip
+            MIDI2PWMv2-JLCPCB.zip
+            MIDI2PWMv2-PCBWay.zip
